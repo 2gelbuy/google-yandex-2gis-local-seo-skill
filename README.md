@@ -1,5 +1,7 @@
 # Локальное SEO для Google, Яндекс и 2ГИС
 
+[![Grok Build skills](https://github.com/2gelbuy/google-yandex-2gis-local-seo-skill/actions/workflows/grok-skills.yml/badge.svg)](https://github.com/2gelbuy/google-yandex-2gis-local-seo-skill/actions/workflows/grok-skills.yml)
+
 RU-first agent skill для аудита карточек организации в Google Business Profile,
 Google Maps, Яндекс Бизнесе, Яндекс Картах, 2ГИС/2GIS, Yandex Webmaster,
 справочниках, NAP и LocalBusiness schema.
