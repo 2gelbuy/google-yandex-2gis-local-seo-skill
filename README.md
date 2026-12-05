@@ -98,6 +98,12 @@ Install to every target agent directory that the `skills` CLI supports:
 npx skills add 2gelbuy/google-yandex-2gis-local-seo-skill -g -a '*' -s google-yandex-2gis-local-seo -y
 ```
 
+Install for Grok Build (checked with `grok` 1.0.92: the skill is discovered):
+
+```bash
+grok plugin install 2gelbuy/google-yandex-2gis-local-seo-skill --trust
+```
+
 Check what is installed for a specific agent:
 
 ```bash
@@ -113,6 +119,7 @@ can be loaded manually when a tool does not yet auto-discover skills.
 | Agent / IDE | Install command |
 | --- | --- |
 | Codex | `npx skills add 2gelbuy/google-yandex-2gis-local-seo-skill -g -a codex -s google-yandex-2gis-local-seo -y` |
+| Grok Build | `grok plugin install 2gelbuy/google-yandex-2gis-local-seo-skill --trust` |
 | Claude Code | `npx skills add 2gelbuy/google-yandex-2gis-local-seo-skill -g -a claude-code -s google-yandex-2gis-local-seo -y` |
 | OpenCode | `npx skills add 2gelbuy/google-yandex-2gis-local-seo-skill -g -a opencode -s google-yandex-2gis-local-seo -y` |
 | Cursor | `npx skills add 2gelbuy/google-yandex-2gis-local-seo-skill -g -a cursor -s google-yandex-2gis-local-seo -y` |
